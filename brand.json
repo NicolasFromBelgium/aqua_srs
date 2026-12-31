@@ -1,0 +1,21 @@
+{
+  "hint": "Edit this file to change the name, colors, logo, and main text. logo: leave empty for the four squares in colors.mark, or set a path such as assets/logo.svg. The website reads this file directly. The app reads the same file and needs a rebuild to show the change.",
+  "name": "Aqua SRS",
+  "wordmarkLead": "AQUA",
+  "wordmarkAccent": "SRS",
+  "title": "Aqua SRS",
+  "welcome": "Bienvenue",
+  "tagline": "Plomberie · Chauffage · Ramonage · Débouchage · Urgences",
+  "loaderTag": "Aqua SRS",
+  "email": "contact@aquasrs.be",
+  "logo": "",
+  "icon": "assets/favicon.svg",
+  "colors": {
+    "ink": "#062028",
+    "paper": "#F2F7F7",
+    "muted": "#5A6E72",
+    "accent": "#0E6E78",
+    "accentBright": "#2BB8C4",
+    "mark": "#1497A6"
+  }
+}
